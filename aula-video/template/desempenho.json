@@ -1,0 +1,16 @@
+{
+  "fps": 30,
+  "processos": 4,
+  "abas": 1,
+  "quadrosPorLote": 150,
+  "jpeg": 92,
+  "dpr3d": 1.5,
+  "antialias": true,
+  "sombras": true,
+  "mapaDeSombra": 2048,
+  "escalaPrevia": 0.5,
+  "maxDesenhos": 250,
+  "maxTriangulos": 250000,
+  "crf": 18,
+  "mp4MaximoMB": 16
+}

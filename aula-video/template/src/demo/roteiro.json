@@ -1,0 +1,56 @@
+{
+  "tema": "Busca binária",
+  "duracao_alvo": 10,
+  "estilo": "escuro",
+  "formato": "9:16",
+  "voz": "pm_alex",
+  "velocidade": 0.85,
+  "partes": [
+    {
+      "tipo": "gancho",
+      "titulo": "Cadê a ficha 46?",
+      "frases": [
+        {
+          "texto": "Uma a uma, demora.",
+          "fala": null,
+          "destaque": "demora"
+        }
+      ],
+      "cena": "As fichas entram na gaveta. A 46 se mistura com as outras, e a busca abre uma por uma."
+    },
+    {
+      "tipo": "bloco",
+      "titulo": "Precisa ver todas?",
+      "frases": [
+        {
+          "texto": "O meio já responde.",
+          "fala": null,
+          "destaque": "meio"
+        },
+        {
+          "texto": "Cada corte tira metade.",
+          "fala": null,
+          "destaque": "metade"
+        }
+      ],
+      "cena": "1: uma onda mostra que as fichas estão em ordem, e a do meio, a 33, sobe. 2: metade desce e se apaga; depois, metade da que sobrou."
+    },
+    {
+      "tipo": "recapitulacao",
+      "titulo": "Quantos cortes?",
+      "frases": [
+        {
+          "texto": "São só seis cortes.",
+          "fala": null,
+          "destaque": "seis"
+        },
+        {
+          "texto": "É a busca binária.",
+          "fala": null,
+          "destaque": "busca binária"
+        }
+      ],
+      "cena": "1: sobra a 46, que fica verde. 2: a câmera recua, as cinco fichas abertas acendem e a 46 leva a marca de certo."
+    }
+  ]
+}

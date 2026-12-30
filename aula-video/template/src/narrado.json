@@ -1,0 +1,192 @@
+{
+  "tema": "Busca binária",
+  "estilo": "escuro",
+  "formato": "9:16",
+  "voz": "pm_alex",
+  "velocidade": 0.85,
+  "duracao_alvo": 10,
+  "audio": null,
+  "duracao": 10.0,
+  "partes": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "titulo": "Cadê a ficha 46?",
+      "cena": "As fichas entram na gaveta. A 46 se mistura com as outras, e a busca abre uma por uma.",
+      "inicio": 0.0,
+      "fim": 1.91,
+      "frases": [
+        {
+          "texto": "Uma a uma, demora.",
+          "fala": null,
+          "destaque": "demora",
+          "audio": null,
+          "inicio": 0.4,
+          "duracao": 1.36,
+          "palavras": [
+            {
+              "texto": "Uma",
+              "inicio": 0.4,
+              "fim": 0.74
+            },
+            {
+              "texto": "a",
+              "inicio": 0.74,
+              "fim": 1.08
+            },
+            {
+              "texto": "uma,",
+              "inicio": 1.08,
+              "fim": 1.42
+            },
+            {
+              "texto": "demora.",
+              "inicio": 1.42,
+              "fim": 1.76
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bloco",
+      "tipo": "bloco",
+      "titulo": "Precisa ver todas?",
+      "cena": "1: uma onda mostra que as fichas estão em ordem, e a do meio, a 33, sobe. 2: metade desce e se apaga; depois, metade da que sobrou.",
+      "inicio": 1.91,
+      "fim": 5.43,
+      "frases": [
+        {
+          "texto": "O meio já responde.",
+          "fala": null,
+          "destaque": "meio",
+          "audio": null,
+          "inicio": 2.31,
+          "duracao": 1.36,
+          "palavras": [
+            {
+              "texto": "O",
+              "inicio": 2.31,
+              "fim": 2.65
+            },
+            {
+              "texto": "meio",
+              "inicio": 2.65,
+              "fim": 2.99
+            },
+            {
+              "texto": "já",
+              "inicio": 2.99,
+              "fim": 3.33
+            },
+            {
+              "texto": "responde.",
+              "inicio": 3.33,
+              "fim": 3.67
+            }
+          ]
+        },
+        {
+          "texto": "Cada corte tira metade.",
+          "fala": null,
+          "destaque": "metade",
+          "audio": null,
+          "inicio": 3.92,
+          "duracao": 1.36,
+          "palavras": [
+            {
+              "texto": "Cada",
+              "inicio": 3.92,
+              "fim": 4.26
+            },
+            {
+              "texto": "corte",
+              "inicio": 4.26,
+              "fim": 4.6
+            },
+            {
+              "texto": "tira",
+              "inicio": 4.6,
+              "fim": 4.94
+            },
+            {
+              "texto": "metade.",
+              "inicio": 4.94,
+              "fim": 5.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recapitulacao",
+      "tipo": "recapitulacao",
+      "titulo": "Quantos cortes?",
+      "cena": "1: sobra a 46, que fica verde. 2: a câmera recua, as cinco fichas abertas acendem e a 46 leva a marca de certo.",
+      "inicio": 5.43,
+      "fim": 10.0,
+      "frases": [
+        {
+          "texto": "São só seis cortes.",
+          "fala": null,
+          "destaque": "seis",
+          "audio": null,
+          "inicio": 5.83,
+          "duracao": 1.36,
+          "palavras": [
+            {
+              "texto": "São",
+              "inicio": 5.83,
+              "fim": 6.17
+            },
+            {
+              "texto": "só",
+              "inicio": 6.17,
+              "fim": 6.51
+            },
+            {
+              "texto": "seis",
+              "inicio": 6.51,
+              "fim": 6.85
+            },
+            {
+              "texto": "cortes.",
+              "inicio": 6.85,
+              "fim": 7.19
+            }
+          ]
+        },
+        {
+          "texto": "É a busca binária.",
+          "fala": null,
+          "destaque": "busca binária",
+          "audio": null,
+          "inicio": 7.44,
+          "duracao": 1.36,
+          "palavras": [
+            {
+              "texto": "É",
+              "inicio": 7.44,
+              "fim": 7.78
+            },
+            {
+              "texto": "a",
+              "inicio": 7.78,
+              "fim": 8.12
+            },
+            {
+              "texto": "busca",
+              "inicio": 8.12,
+              "fim": 8.46
+            },
+            {
+              "texto": "binária.",
+              "inicio": 8.46,
+              "fim": 8.8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

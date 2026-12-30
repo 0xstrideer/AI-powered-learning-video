@@ -1,0 +1,32 @@
+{
+  "name": "aula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto Remotion de uma aula do aula-video",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "verificar": "tsc --noEmit && tsx testes/verificar.ts"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.552",
+    "@remotion/three": "4.0.552",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "tsx": "4.23.18",
+    "typescript": "5.9.3"
+  }
+}

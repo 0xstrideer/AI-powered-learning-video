@@ -1,0 +1,15 @@
+node_modules/
+build/
+out/
+videos/
+.nuvem/
+__pycache__/
+*.pyc
+.venv/
+
+# audio, video e modelos de voz
+*.wav
+*.mp3
+*.mp4
+*.onnx
+voices-*.bin
